@@ -1,0 +1,27 @@
+{
+  "name": "weather-forecast-server",
+  "version": "1.0.0",
+  "description": "Weather Forecast API using Express and OpenWeatherMap",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "weather",
+    "forecast",
+    "express",
+    "openweathermap"
+  ],
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.23.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
