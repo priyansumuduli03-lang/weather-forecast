@@ -4,9 +4,7 @@ A full-stack Weather Forecast application that lets users search for a city and 
 
 ## 🚀 Live Demo
 
-- **Frontend:** https://weather-forecast-pearl-mu.vercel.app
-- **Backend API:** https://weather-forecast-bj40.onrender.com
-- **API Health Check:** https://weather-forecast-bj40.onrender.com/api/health
+- **Frontend:** https://client-eight-lake-11.vercel.app
 
 ## ✨ Features
 
