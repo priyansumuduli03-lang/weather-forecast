@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API = "http://localhost:5000/api/weather";
+const API = import.meta.env.VITE_WEATHER_API_URL;
 
 export const getWeather = async (city) => {
   const response = await axios.get(API, {
